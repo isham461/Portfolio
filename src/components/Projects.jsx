@@ -3,6 +3,30 @@ import { ExternalLink, Github } from 'lucide-react';
 const Projects = () => {
   const projects = [
     {
+      title: "Software Developer Salary Predictor",
+      description: "Developed a predictive machine learning model to estimate software developer compensation based on global industry benchmarks.",
+      bullets: [
+        "Utilized Python, Pandas, and Scikit-Learn to train a Random Forest Regressor on comprehensive developer survey data.",
+        "Designed an interactive frontend interface using Flask and Bootstrap 5 to process user inputs and deliver real-time salary projections."
+      ],
+      tech: ["Python", "Flask", "Scikit-Learn", "Bootstrap 5", "Machine Learning"],
+      image: "/salarypredictor.png",
+      live: null,
+      github: "https://github.com/isham461/salary_predictor"
+    },
+    {
+      title: "Insurance Fraud Detector",
+      description: "Engineered a data-driven classification model to identify anomalous patterns and flag potentially fraudulent insurance claims.",
+      bullets: [
+        "Leveraged Pandas for complex dataset manipulation and Matplotlib to visualize key risk factors and core fraud indicators.",
+        "Streamlined the exploratory data analysis and model optimization workflow natively within Jupyter Notebooks."
+      ],
+      tech: ["Python", "Pandas", "Matplotlib", "Jupyter", "Machine Learning"],
+      image: "/trustscore.png",
+      live: "https://insurance-fraud-detector-three.vercel.app",
+      github: "https://github.com/isham461/Insurance-Fraud-Detector"
+    },
+    {
       title: "PawGuard — AI Stray Animal Rescue Advisor",
       description: "An AI-powered emergency advisor built for the 1M1B AI for Sustainability Virtual Internship, designed to mitigate urban human-animal conflict (SDG 11 & SDG 15).",
       bullets: [
@@ -34,7 +58,7 @@ const Projects = () => {
       title: "Lettering Gallery",
       description: "A custom digital gallery showcasing my physical Gothic and Blackletter calligraphy artwork. This visually rich portfolio highlights my artistic eye and translates my lettering skills into an interactive web experience.",
       tech: ["React", "Tailwind CSS", "Framer Motion"],
-      image: "/letteringgallery.png",
+      image: "/ishamartspace.png",
       live: "https://lettering-seven.vercel.app/#gallery",
       github: "https://github.com/isham461/lettering.git"
     }

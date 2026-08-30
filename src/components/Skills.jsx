@@ -1,8 +1,8 @@
 const Skills = () => {
   const skillCategories = [
     {
-      title: "Data Analytics & Visualization",
-      skills: ["Power BI", "Tableau", "Streamlit", "Excel", "Google Spreadsheets", "Pandas", "NumPy", "Matplotlib", "Data Analysis & Visualization"]
+      title: "Data Science & Analytics",
+      skills: ["Power BI", "Tableau", "Streamlit", "Excel", "Google Spreadsheets", "Pandas", "NumPy", "Matplotlib", "Data Analysis & Visualization", "Machine Learning"]
     },
     {
       title: "Development & Languages",

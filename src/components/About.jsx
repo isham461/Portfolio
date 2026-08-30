@@ -23,7 +23,7 @@ const About = () => {
               I am a driven <span className="font-semibold text-blue-600 dark:text-blue-400">Second-Year B.Tech student</span> specializing in Artificial Intelligence & Data Science. I bridge the gap between creative web development and analytical data science to build practical, user-centric applications.
             </p>
             <p className="text-xl text-slate-700 dark:text-slate-300 leading-relaxed">
-              Currently, I am expanding my technical toolkit with competitive programming, developing modern full-stack web solutions, and building intuitive dashboards with Power BI, Tableau, and Excel to derive actionable insights from complex data.
+              Currently, I am expanding my technical toolkit with competitive programming, developing modern full-stack web solutions, and diving deeper into the field of Machine Learning. I also build intuitive dashboards with Power BI, Tableau, and Excel to derive actionable insights from complex data.
             </p>
             <p className="text-xl text-slate-700 dark:text-slate-300 leading-relaxed italic">
               When I'm not coding or designing, I explore intricate forms of Gothic calligraphy, finding a creative discipline that enhances my technical work.

@@ -8,10 +8,10 @@ const Navbar = () => {
 
   const navLinks = [
     { name: 'About', href: '#about' },
-    { name: 'Skills', href: '#skills' },
     { name: 'Projects', href: '#projects' },
+    { name: 'Skills', href: '#skills' },
     { name: 'Contact', href: '#contact' },
-    { name: 'Resume', href: '/IshamResume.pdf', external: true },
+    { name: 'Resume', href: '/ResumeAug.pdf', external: true },
   ];
 
   return (
