@@ -11,7 +11,7 @@ const Navbar = () => {
     { name: 'Projects', href: '#projects' },
     { name: 'Skills', href: '#skills' },
     { name: 'Contact', href: '#contact' },
-    { name: 'Resume', href: '/ResumeAug.pdf', external: true },
+    { name: 'Resume', href: '/Isham_Resume.pdf', external: true },
   ];
 
   return (

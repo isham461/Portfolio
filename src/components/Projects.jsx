@@ -39,6 +39,18 @@ const Projects = () => {
       github: "https://github.com/isham461/PawGuardAI"
     },
     {
+      title: "Movie Recommender System",
+      description: "Built a content-based recommendation engine on the TMDB 5000 dataset to surface relevant movies based on plot overviews, genres, keywords, cast, and director profiles.",
+      bullets: [
+        "Parsed nested JSON metadata and engineered unified text tags using NLTK PorterStemmer, Scikit-Learn CountVectorizer, and Cosine Similarity.",
+        "Built an interactive Streamlit web application backed by cached serialized artifacts to deliver instant top-5 movie recommendations."
+      ],
+      tech: ["Python", "Pandas", "Scikit-Learn", "NLTK", "Streamlit", "Machine Learning"],
+      image: "/movierecommender.png",
+      live: null,
+      github: "https://github.com/isham461/movie-recommender-system"
+    },
+    {
       title: "Dais Activity Hub",
       description: "A centralized platform designed to streamline, track, and manage events and daily engagements. Built with a strong focus on delivering a clean, intuitive frontend interface for seamless activity monitoring.",
       tech: ["React", "Tailwind CSS"],

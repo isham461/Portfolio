@@ -6,7 +6,7 @@ const Skills = () => {
     },
     {
       title: "Development & Languages",
-      skills: ["Python", "C", "HTML5", "CSS3", "JavaScript"]
+      skills: ["Python", "Java", "C", "HTML5", "CSS3", "JavaScript"]
     },
     {
       title: "Tools & Coding Platforms",
