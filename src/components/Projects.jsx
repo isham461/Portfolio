@@ -27,18 +27,6 @@ const Projects = () => {
       github: "https://github.com/isham461/Insurance-Fraud-Detector"
     },
     {
-      title: "PawGuard — AI Stray Animal Rescue Advisor",
-      description: "An AI-powered emergency advisor built for the 1M1B AI for Sustainability Virtual Internship, designed to mitigate urban human-animal conflict (SDG 11 & SDG 15).",
-      bullets: [
-        "Engineered a local RAG pipeline to securely ground AI responses in verified documents like the PCA Act 1960 and WHO Rabies Protocols, completely preventing AI hallucinations.",
-        "Designed a modern, glassmorphic UI featuring a real-time AI advisor chat, legal rights vault, and emergency first-aid dashboard."
-      ],
-      tech: ["React", "Tailwind CSS", "RAG", "IBM Granite AI"],
-      image: "/pawgaurd.png",
-      live: null,
-      github: "https://github.com/isham461/PawGuardAI"
-    },
-    {
       title: "Movie Recommender System",
       description: "Built a content-based recommendation engine on the TMDB 5000 dataset to surface relevant movies based on plot overviews, genres, keywords, cast, and director profiles.",
       bullets: [
@@ -49,6 +37,30 @@ const Projects = () => {
       image: "/movierecommender.png",
       live: null,
       github: "https://github.com/isham461/movie-recommender-system"
+    },
+    {
+      title: "RFM Customer Segmentation",
+      description: "Built an unsupervised customer segmentation pipeline on over 1M real UK e-commerce transactions from the UCI Online Retail II dataset to uncover actionable buyer personas and revenue drivers.",
+      bullets: [
+        "Cleaned raw transactional logs, engineered customer-level Recency, Frequency, and Monetary (RFM) features, and resolved heavy right-skew using log transformation and StandardScaler.",
+        "Evaluated optimal cluster counts via the Elbow Method and Silhouette Score before training K-Means to profile VIP, Loyal, At-Risk, and Hibernating segments using Snake Plots."
+      ],
+      tech: ["Python", "Pandas", "Scikit-Learn", "Seaborn", "K-Means", "Machine Learning"],
+      image: "/rfmsegmentation.jpg",
+      live: null,
+      github: "https://github.com/isham461/customer_segmentation"
+    },
+    {
+      title: "PawGuard — AI Stray Animal Rescue Advisor",
+      description: "An AI-powered emergency advisor built for the 1M1B AI for Sustainability Virtual Internship, designed to mitigate urban human-animal conflict (SDG 11 & SDG 15).",
+      bullets: [
+        "Engineered a local RAG pipeline to securely ground AI responses in verified documents like the PCA Act 1960 and WHO Rabies Protocols, completely preventing AI hallucinations.",
+        "Designed a modern, glassmorphic UI featuring a real-time AI advisor chat, legal rights vault, and emergency first-aid dashboard."
+      ],
+      tech: ["React", "Tailwind CSS", "RAG", "IBM Granite AI"],
+      image: "/pawgaurd.png",
+      live: null,
+      github: "https://github.com/isham461/PawGuardAI"
     },
     {
       title: "Dais Activity Hub",
